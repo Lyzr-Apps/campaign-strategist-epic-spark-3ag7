@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Campaign Intent",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "campaign_strategy_agent",
+      "type": "Agent",
+      "label": "Campaign Strategy Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Campaign Strategy Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "campaign_strategy_agent"
+    },
+    {
+      "source": "campaign_strategy_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "campaign_strategy_agent",
+      "agent_id": "699e434a061ba2bc947ebaa7",
+      "name": "Campaign Strategy Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "699e433ae9e49857cb7ae406"
+    }
+  ]
+}

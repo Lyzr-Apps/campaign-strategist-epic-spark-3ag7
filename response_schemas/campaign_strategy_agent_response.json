@@ -1,0 +1,14 @@
+{
+  "agent_name": "Campaign Strategy Agent",
+  "agent_id": "699e434a061ba2bc947ebaa7",
+  "description": "Understands user campaign intent via conversational input, searches the brand knowledge base (brand strategy, identity, audience, occasion matrix, price elasticity), and generates comprehensive, contextually grounded campaign strategies",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The campaign strategy response in markdown format"
+  }
+}
